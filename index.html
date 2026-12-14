@@ -1,85 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f5f7f3" />
-  <meta name="description" content="一场关于中国的轻盈探索之旅，发现每个省份的风景、人文与故事。" />
-  <title>山河漫游 · 中国省份探索</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffb2c8">
+<title>知遇搭子社｜限时福利</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="山河漫游首页">
-      <span class="brand-mark">山</span><span><strong>山河漫游</strong><small>CHINA · DISCOVERY</small></span>
-    </a>
-    <nav class="nav-links"><a class="active" href="#explore">探索中国</a><a href="#highlights">灵感目的地</a><a href="#about">关于旅程</a></nav>
-    <button class="nav-cta" id="randomTop">随机发现 <span>↗</span></button>
-    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+<div class="page">
+  <header class="top">
+    <div class="logo"><span class="logo-icon">知</span><span><b>知遇轻创</b><small>♡ 已牵线 3000+ 对</small></span></div>
+    <div class="slogan">高效脱单 · 真实社交<br>精准匹配 · 机会更多</div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> A JOURNEY THROUGH CHINA</div>
-        <h1>把中国，<br><em>慢慢</em>走一遍。</h1>
-        <p class="hero-desc">从山海湖泊到烟火街巷，点亮一张地图，遇见每个地方独有的风景与故事。</p>
-        <div class="hero-actions"><a class="primary-btn" href="#explore">开始探索 <span>↓</span></a><button class="text-btn" id="randomHero">今天去哪里？ <span>↗</span></button></div>
-        <div class="hero-meta"><div class="avatar-stack"><i>山</i><i>海</i><i>城</i></div><span>34 个省级行政区 · 无限种旅行灵感</span></div>
-      </div>
-      <div class="hero-art">
-        <div class="hero-image" role="img" aria-label="中国山水风景"></div>
-        <div class="image-note"><span>01 / 34</span><strong>山河辽阔，值得亲自抵达</strong><small>THE BEAUTY OF CHINA</small></div>
-        <div class="floating-stamp">去看<br>世界<br>也看<br>中国</div>
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>探索从这里开始</span></div>
-    </section>
+  <section class="masthead">
+    <h1><span>知遇</span>搭子社</h1>
+    <nav class="nav">
+      <span>♟ 搭子群</span><i></i><span>♥ 恋爱投稿</span><i></i><span>◎ 精准介绍</span><i></i><span>▤ 恋爱攻略</span>
+    </nav>
+  </section>
 
-    <section class="explore-section" id="explore">
-      <div class="section-heading">
-        <div><div class="eyebrow">EXPLORE THE MAP</div><h2>发现你的下一站</h2><p>搜索一个省份，或从下面的卡片开始漫游。</p></div>
-        <div class="stats"><strong>34</strong><span>个省级行政区</span><b>·</b><strong>01</strong><span>张探索清单</span></div>
-      </div>
+  <section class="offer">
+    <div class="limited-label">限时<br>福利</div>
+    <div class="offer-copy">
+      <h2>进群送<span>「同城交友搭子群」</span></h2>
+      <p>名额有限 · 后续可永久免费进群 ♡</p>
+    </div>
+    <div class="map-pin">♥</div>
+  </section>
 
-      <div class="control-panel">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索省份、简称或关键词…" autocomplete="off"><kbd>⌘ K</kbd></label>
-        <div class="filter-row">
-          <div class="filter-group" id="regionFilters">
-            <button class="filter-chip active" data-region="全部">全部地区</button>
-            <button class="filter-chip" data-region="华北">华北</button>
-            <button class="filter-chip" data-region="东北">东北</button>
-            <button class="filter-chip" data-region="华东">华东</button>
-            <button class="filter-chip" data-region="华中">华中</button>
-            <button class="filter-chip" data-region="华南">华南</button>
-            <button class="filter-chip" data-region="西南">西南</button>
-            <button class="filter-chip" data-region="西北">西北</button>
-          </div>
-          <button class="saved-filter" id="savedFilter">♡ <span>我的收藏</span> <b id="savedCount">0</b></button>
-        </div>
-      </div>
-      <div class="results-line"><span id="resultCount">共 34 个目的地</span><span>按省级行政区浏览 <i>✦</i></span></div>
-      <div class="province-grid" id="provinceGrid"></div>
-      <div class="empty-state" id="emptyState" hidden><span>☁</span><h3>暂时没有找到这个地方</h3><p>试试其他关键词，或切换地区看看。</p><button class="text-btn" id="resetSearch">清除筛选 ↗</button></div>
-    </section>
+  <section class="middle">
+    <div class="benefits">
+      <article><span class="ico">♥</span><div><b>可恋爱 / 聊天 / 游戏 / 红包互动</b><small>轻松认识有趣的人</small></div></article>
+      <article><span class="ico">♟</span><div><b>全员真实交友对象，可自由加好友</b><small>真实交友，真诚脱单</small></div></article>
+      <article><span class="ico">✦</span><div><b>专人管理，群内活跃，消息99+</b><small>氛围好，回复快，脱单效率高</small></div></article>
+      <article><span class="ico">✓</span><div><b>严格过滤广告，环境纯净</b><small>杜绝骚扰，安心交友</small></div></article>
+    </div>
+    <aside class="gift">
+      <div class="gift-heading">➜ 进群即送 ·</div>
+      <div class="book"><div>恋爱<br>秘籍</div><span>♥</span></div>
+      <div class="worth">价值<strong>128</strong>元</div>
+      <b class="book-title">《恋爱秘籍》一份</b>
+      <small>助你提升社交力，快速脱单</small>
+    </aside>
+  </section>
 
-    <section class="inspiration" id="highlights">
-      <div class="inspiration-image"></div>
-      <div class="inspiration-copy"><div class="eyebrow">TRAVEL INSPIRATION</div><h2>每一次出发，<br>都是与生活的重逢。</h2><p>不必赶路，也不必定义远方。去一座城，吃一顿饭，听一段故事，让旅途自然发生。</p><a href="#explore">找到心动的目的地 <span>↗</span></a></div>
-    </section>
+  <section class="price">
+    <div class="old"><small>原价</small><del>39.9</del></div>
+    <div class="new"><small>限时价</small><strong><i>¥</i>19.9</strong></div>
+    <div class="save"><b>限时<br>特惠</b><small>立省20元</small></div>
+  </section>
 
-    <section class="about-section" id="about"><div class="about-symbol">山</div><div><div class="eyebrow">ABOUT THIS JOURNEY</div><h2>让每一寸山河，都值得被看见。</h2><p>山河漫游是一份轻松的中国省份探索清单。收藏喜欢的地方，打开详情，开始计划下一次出发。</p></div><a class="back-top" href="#">回到顶部 ↑</a></section>
-  </main>
-  <footer><span>© 2026 山河漫游 · 中国省份探索</span><span>MADE FOR CURIOUS HEARTS</span></footer>
+  <section class="trust">
+    <div><span>♢</span><b>真心交友</b><small>拒绝虚假信息</small></div>
+    <div><span>♙</span><b>专人管理</b><small>群内秩序有保障</small></div>
+    <div><span>♥</span><b>男女比例协调</b><small>友好交流 · 平等相处</small></div>
+    <div><span>♟</span><b>高质量脱单群</b><small>活跃氛围 · 用心交流</small></div>
+  </section>
 
-  <dialog id="detailDialog" class="detail-dialog">
-    <button class="dialog-close" id="dialogClose" aria-label="关闭">×</button>
-    <div class="detail-cover" id="detailCover"></div>
-    <div class="detail-content"><div class="eyebrow" id="detailRegion"></div><h2 id="detailName"></h2><p class="detail-subtitle" id="detailSubtitle"></p><p id="detailDescription"></p><div class="detail-tags" id="detailTags"></div><button class="primary-btn" id="detailFavorite">♡ 收藏这个地方</button></div>
-  </dialog>
-  <script src="script.js"></script>
+  <section class="join-area">
+    <div class="big-heart">♥</div>
+    <div class="join-copy"><h2>立即加入 <span>▶</span></h2><p>优质单身聚集地 · 脱单快人一步</p></div>
+    <button id="join">立即加入 <span>➜</span></button>
+  </section>
+
+  <footer>
+    <span>♡ 社交产品 · 轻松加入不失趣味</span>
+    <span>♡ 进群即视为同意群规，请文明交友</span>
+  </footer>
+</div>
+<div class="toast" id="toast">请先配置真实入群链接</div>
+<script src="script.js"></script>
 </body>
 </html>
