@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6ef">
+  <meta name="description" content="一场跨越山河的旅行，发现中国34个省级行政区的独特魅力。">
+  <title>中国 · 省份探索 | 山河之间，遇见中国</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="中国省份探索首页"><span class="brand-mark">⌁</span><span>中国 · 省份探索</span></a>
+    <nav aria-label="主导航">
+      <button class="nav-btn active" data-view="explore">⌕ <span>省份探索</span></button>
+      <button class="nav-btn" data-view="regions">⌖ <span>地区视图</span></button>
+      <button class="nav-btn" data-view="favorites">♡ <span>我的收藏</span><i id="nav-fav-count">0</i></button>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A JOURNEY THROUGH CHINA</p>
+        <h1>中国省份探索</h1>
+        <p class="hero-desc">一场跨越山河的旅行，<br>发现每一片土地的独特魅力。</p>
+        <div class="hero-stats">
+          <div><strong>34</strong><span>省级行政区</span></div>
+          <div><strong>7</strong><span>地理分区</span></div>
+          <div><strong id="hero-fav-count">0</strong><span>我的收藏</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun"></span><span class="bird bird-one">⌁</span><span class="bird bird-two">⌁</span>
+        <div class="mountain back"></div><div class="mountain front"></div>
+        <div class="wall"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="hero-caption">山河万里 · 四季皆有风景</div>
+      </div>
+    </section>
+
+    <section id="explore-view" class="view">
+      <div class="toolbar">
+        <label class="search"><span>⌕</span><input id="search-input" type="search" placeholder="搜索省份、城市或特色美食…" autocomplete="off"><button id="clear-search" aria-label="清空搜索">×</button></label>
+        <div class="filters" id="filters" aria-label="地区筛选"></div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">DISCOVER CHINA</p><h2 id="list-title">发现中国</h2></div><span id="result-count">34 个地区</span></div>
+      <div class="content-layout">
+        <div id="province-grid" class="province-grid" aria-live="polite"></div>
+        <aside id="detail-panel" class="detail-panel">
+          <div class="detail-cover default-cover"><span>🏮</span><small>TRAVEL JOURNAL</small></div>
+          <div class="detail-body">
+            <span class="pill">旅行手账 · FEATURED</span>
+            <h2>下一站，去哪里？</h2>
+            <p class="detail-intro">选择一张省份卡片，探索当地的城市、风景、美食和文化。让每一次点击，都成为一次小小的旅行。</p>
+            <div class="welcome-note">“读万卷书，也行万里路。”<br><small>愿你在山河之间，遇见喜欢的风景。</small></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="regions-view" class="view hidden">
+      <div class="section-heading"><div><p class="eyebrow">REGIONAL GUIDE</p><h2>按地区慢慢逛</h2></div><span>7 个地理分区</span></div>
+      <p class="section-desc">选择一个区域，看看那里有哪些值得探索的地方。</p>
+      <div id="region-grid" class="region-grid"></div>
+      <p class="map-note">注：此版本提供地区分类浏览，并非精确地理边界地图。</p>
+    </section>
+
+    <section id="favorites-view" class="view hidden">
+      <div class="section-heading"><div><p class="eyebrow">YOUR TRAVEL LIST</p><h2>我的旅行收藏</h2></div><span id="favorite-count">0 个目的地</span></div>
+      <p class="section-desc">把心动的目的地收进旅行手账。</p>
+      <div id="favorite-grid" class="province-grid favorites-grid"></div>
+    </section>
+
+    <footer><div class="footer-art">🌿　🏞️　🌸</div><strong>每一片土地，都有自己的故事</strong><p>中国 · 省份探索旅行手账</p></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
