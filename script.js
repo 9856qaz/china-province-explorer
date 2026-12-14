@@ -1,53 +1,66 @@
 const provinces = [
-['北京','北京','华北','🏯','古都风韵','故宫、八达岭长城','北京烤鸭','皇家文化与胡同生活交织的历史名城。'],
-['天津','天津','华北','🎡','海河之城','天津之眼、五大道','煎饼果子','海河穿城而过，融合中西风情。'],
-['河北','石家庄','华北','🏔️','燕赵大地','山海关、承德避暑山庄','驴肉火烧','长城雄关与皇家园林相映成趣。'],
-['山西','太原','华北','🏛️','三晋文化','平遥古城、云冈石窟','刀削面','古建与晋商文化留下厚重印记。'],
-['内蒙古','呼和浩特','华北','🐎','辽阔草原','呼伦贝尔、响沙湾','手把肉','草原辽阔，牧歌悠扬。'],
-['辽宁','沈阳','东北','🏙️','海滨之城','沈阳故宫、大连海滨','锅包肉','山海相依，工业文化与海滨风光并存。'],
-['吉林','长春','东北','❄️','长白胜境','长白山、雾凇岛','冷面','雪山、森林和冬日雾凇令人难忘。'],
-['黑龙江','哈尔滨','东北','⛄','冰雪之都','冰雪大世界、中央大街','红肠','冰雪艺术与欧陆风情相遇。'],
-['上海','上海','华东','🌆','魔都风情','外滩、豫园','生煎包','现代都市与老上海风情交汇。'],
-['江苏','南京','华东','🏮','江南水乡','苏州园林、中山陵','盐水鸭','园林、小桥与古城文化。'],
-['浙江','杭州','华东','🍵','诗意江南','西湖、乌镇','东坡肉','山水相依，人文荟萃，有人间天堂之称。'],
-['安徽','合肥','华东','🏡','徽风皖韵','黄山、宏村','臭鳜鱼','粉墙黛瓦与奇峰云海相映。'],
-['福建','福州','华东','🌊','山海之城','鼓浪屿、武夷山','佛跳墙','碧海丹山，闽南文化独具魅力。'],
-['江西','南昌','华东','⛰️','人文胜地','庐山、景德镇','瓦罐汤','瓷都风华与山水诗意相伴。'],
-['山东','济南','华东','🌅','齐鲁大地','泰山、青岛海滨','鲁菜','山海与儒家文化交织的齐鲁之地。'],
-['河南','郑州','华中','🐉','华夏之源','龙门石窟、少林寺','烩面','中原文明源远流长。'],
-['湖北','武汉','华中','🌸','江城武汉','黄鹤楼、武当山','热干面','长江与汉水交汇，湖光山色秀美。'],
-['湖南','长沙','华中','🌶️','湘味之乡','张家界、岳阳楼','剁椒鱼头','奇峰秀水与热辣湘味相伴。'],
-['广东','广州','华南','🥢','岭南风情','广州塔、丹霞山','广式早茶','岭南文化与繁华都市相融。'],
-['广西','南宁','华南','🏞️','山水如画','桂林山水、阳朔','螺蛳粉','峰林倒映碧水，山水风光如诗。'],
-['海南','海口','华南','🏝️','椰风海韵','三亚、蜈支洲岛','文昌鸡','阳光、沙滩与热带海岛风情。'],
-['重庆','重庆','西南','🌃','山城烟火','洪崖洞、武隆','重庆火锅','山城层叠，夜景与市井烟火迷人。'],
-['四川','成都','西南','🐼','天府之国','九寨沟、都江堰','四川火锅','雪山、竹海与悠闲生活交相辉映。'],
-['贵州','贵阳','西南','💧','多彩贵州','黄果树瀑布、西江千户苗寨','酸汤鱼','瀑布与民族村寨展现多彩风貌。'],
-['云南','昆明','西南','🌺','彩云之南','丽江古城、洱海','过桥米线','四季如春，多民族文化绚丽多姿。'],
-['西藏','拉萨','西南','🏔️','雪域高原','布达拉宫、纳木错','藏面','雪山圣湖与高原文化令人向往。'],
-['陕西','西安','西北','🏺','千年古都','兵马俑、大雁塔','肉夹馍','丝路起点，历史遗迹遍布。'],
-['甘肃','兰州','西北','🐫','丝路长廊','莫高窟、鸣沙山','兰州牛肉面','大漠、石窟和丝绸之路文化。'],
-['青海','西宁','西北','🏞️','高原明珠','青海湖、茶卡盐湖','手抓羊肉','湖泊与雪山构成壮美高原画卷。'],
-['宁夏','银川','西北','🌾','塞上江南','沙坡头、西夏陵','羊肉臊子面','黄河滋养的绿洲与沙漠并存。'],
-['新疆','乌鲁木齐','西北','🏜️','辽阔西域','天山天池、喀纳斯','大盘鸡','壮美山川与多元文化交织。'],
-['台湾','台北','华东','🌴','宝岛风光','日月潭、阿里山','牛肉面','山海风景与丰富的地方文化。'],
-['香港','香港','华南','🌃','东方之珠','维多利亚港、太平山','港式点心','繁华都市与海港景致相映。'],
-['澳门','澳门','华南','🎡','中西荟萃','大三巴、澳门旅游塔','葡式蛋挞','中西文化交融，街巷别具韵味。']
+["北京","京","华北","古都文化 · 胡同烟火","https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=80","故宫红墙映着晨光，胡同里藏着老北京的日常。这里有厚重的历史，也有不断生长的现代活力。",["故宫","长城","胡同"]],
+["天津","津","华北","海河风光 · 津门风味","https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80","沿着海河散步，听相声、尝煎饼果子，在中西交融的街区感受松弛的城市节奏。",["海河","五大道","古文化街"]],
+["河北","冀","华北","燕赵大地 · 长城雄关","https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80","从山海关到承德避暑山庄，燕赵大地的山川与历史在这里交汇。",["山海关","承德避暑山庄","白洋淀"]],
+["山西","晋","华北","古建瑰宝 · 晋商文化","https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=80","古城、古寺与大院构成独特的时光肌理，平遥的街巷尤其适合慢慢走。",["平遥古城","云冈石窟","五台山"]],
+["内蒙古","蒙","华北","辽阔草原 · 星河牧歌","https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80","草原铺展到天边，风吹过牧场与沙海，适合把步伐放慢，感受辽阔。",["呼伦贝尔","响沙湾","阿尔山"]],
+["辽宁","辽","东北","海滨城市 · 工业记忆","https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80","从大连的海岸线到沈阳的历史街区，山海与城市记忆交织。",["大连海岸","沈阳故宫","本溪水洞"]],
+["吉林","吉","东北","长白山色 · 林海雪原","https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80","长白山的天池、森林与温泉，四季都有不同的自然惊喜。",["长白山","净月潭","雾凇岛"]],
+["黑龙江","黑","东北","冰雪世界 · 北国风光","https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=900&q=80","冬日冰雪与俄式建筑相映成趣，夏天也有湿地、森林与清凉。",["哈尔滨冰雪大世界","雪乡","五大连池"]],
+["上海","沪","华东","摩登天际 · 海派风情","https://images.unsplash.com/photo-1538428494232-9c0d8a3abfaz?auto=format&fit=crop&w=900&q=80","梧桐树影、外滩夜色与创意街区，让这座城市总有新鲜的一面。",["外滩","武康路","豫园"]],
+["江苏","苏","华东","江南水韵 · 园林雅致","https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80","园林、古镇与湖泊串起温柔的江南，适合在一桥一巷间寻找诗意。",["苏州园林","周庄","瘦西湖"]],
+["浙江","浙","华东","诗画山水 · 茶香海岸","https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80","西湖的柔美、山海的清朗与茶园的绿意，让浙江拥有丰富的旅行层次。",["西湖","乌镇","雁荡山"]],
+["安徽","皖","华东","徽派古村 · 黄山云海","https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80","粉墙黛瓦的徽州村落与黄山云海相映，山水之间藏着东方美学。",["黄山","宏村","西递"]],
+["福建","闽","华东","山海茶乡 · 闽南古厝","https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80","土楼、海岛与茶山构成多元风景，闽南街巷里也有浓浓的人情味。",["鼓浪屿","福建土楼","武夷山"]],
+["江西","赣","华东","庐山云雾 · 瓷都雅韵","https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=80","庐山云雾、婺源春色与景德镇瓷韵，让江西的旅程充满层次。",["庐山","婺源","景德镇"]],
+["山东","鲁","华东","齐鲁风骨 · 山海相逢","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80","登泰山看日出，沿海岸吹海风，在齐鲁大地感受山海与人文。",["泰山","青岛海滨","曲阜三孔"]],
+["河南","豫","华中","华夏古都 · 少林禅意","https://images.unsplash.com/photo-1466442929976-97f336a657be?auto=format&fit=crop&w=900&q=80","中原大地承载着悠久的文明，古都遗迹与山水名胜值得细细探访。",["龙门石窟","少林寺","开封府"]],
+["湖北","鄂","华中","江湖交汇 · 楚韵悠长","https://images.unsplash.com/photo-1500534314209-a25dib?auto=format&fit=crop&w=900&q=80","长江与湖泊滋养这片土地，城市活力与自然风光在此相遇。",["黄鹤楼","武当山","恩施大峡谷"]],
+["湖南","湘","华中","山水奇秀 · 烟火湘味","https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80","张家界峰林云海、湘西古镇与热辣湘味，组成鲜活又浪漫的湖南。",["张家界","凤凰古城","岳阳楼"]],
+["广东","粤","华南","岭南风情 · 活力湾区","https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80","从骑楼老街到现代天际线，从早茶到海岛，广东总能带来惊喜。",["广州塔","丹霞山","开平碉楼"]],
+["广西","桂","华南","喀斯特山水 · 漓江诗画","https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80","桂林山水如画，阳朔田园与北海海岸各有风情，适合自在漫游。",["漓江","阳朔","涠洲岛"]],
+["海南","琼","华南","椰风海岛 · 阳光假期","https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80","海风、椰林与清澈海水，是放松身心的好理由，也有热带雨林等待探索。",["三亚海湾","分界洲岛","呀诺达"]],
+["重庆","渝","西南","山城夜色 · 立体烟火","https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80","沿坡而建的街巷、穿楼而过的轻轨与热气腾腾的火锅，构成独特山城气质。",["洪崖洞","李子坝","武隆天生三桥"]],
+["四川","川","西南","雪山蜀道 · 熊猫家园","https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80","成都的闲适、川西的雪山草原与九寨沟的彩池，让四川充满探索可能。",["九寨沟","稻城亚丁","都江堰"]],
+["贵州","黔","西南","秘境山水 · 多彩民族","https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80","瀑布、峡谷与层层梯田之间，藏着丰富多彩的民族文化与生活。",["黄果树瀑布","荔波小七孔","西江千户苗寨"]],
+["云南","滇","西南","彩云之南 · 慢生活","https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80","雪山、古城、湖泊与花海交织，云南适合把日子过成一段悠长旅行。",["丽江古城","洱海","玉龙雪山"]],
+["西藏","藏","西南","雪域高原 · 圣洁远方","https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80","高原的辽阔与宁静令人难忘，雪山湖泊之间有独特的人文与信仰景观。",["布达拉宫","纳木错","林芝"]],
+["陕西","陕","西北","千年古都 · 丝路起点","https://images.unsplash.com/photo-1466442929976-97f336a657be?auto=format&fit=crop&w=900&q=80","从兵马俑到古城墙，历史在街巷中触手可及，也能一路追寻丝路故事。",["兵马俑","西安城墙","华山"]],
+["甘肃","甘","西北","丝路长风 · 丹霞秘境","https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80","河西走廊连接古今，丹霞、石窟与戈壁风光展现西北的壮阔。",["莫高窟","张掖丹霞","鸣沙山月牙泉"]],
+["青海","青","西北","湖光天境 · 高原牧歌","https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=80","青海湖的辽阔、茶卡盐湖的倒影与高原草甸，构成纯净的自然画卷。",["青海湖","茶卡盐湖","祁连山"]],
+["宁夏","宁","西北","塞上江南 · 大漠星河","https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80","贺兰山下有葡萄园与古迹，沙坡头的沙漠风光别具魅力。",["沙坡头","西夏陵","贺兰山"]],
+["新疆","新","西北","辽阔边疆 · 四季风景","https://images.unsplash.com/photo-1500534314209-a25dib?auto=format&fit=crop&w=900&q=80","雪山、草原、湖泊与沙漠铺陈出辽阔画卷，每一段公路都像风景长廊。",["喀纳斯","赛里木湖","天山天池"]],
+["香港","港","华南","都会霓虹 · 山海之间","https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80","摩天楼与山径相邻，繁华街区、离岛海岸和多元文化汇成独特城市风景。",["维多利亚港","太平山","大澳"]],
+["澳门","澳","华南","中西交融 · 慢步旧城","https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80","葡式建筑、老街巷与海边步道交织，适合用步行认识这座小城。",["大三巴","议事亭前地","路环"]],
+["台湾","台","华东","岛屿风光 · 人情味道","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80","山海景观与城市生活并存，从海岸公路到夜市小吃，都有鲜明的岛屿气息。",["日月潭","阿里山","九份"]]
 ];
-const regions=['全部','华北','东北','华东','华中','华南','西南','西北'];
-const regionIcons={'华北':'🏯','东北':'❄️','华东':'🌸','华中':'🏮','华南':'🌴','西南':'🐼','西北':'🏜️'};
-const $=s=>document.querySelector(s);
-let region='全部',query='',selected=null,view='explore';
-let favorites=new Set(JSON.parse(localStorage.getItem('china-explorer-favorites')||'[]'));
-function saveFavorites(){localStorage.setItem('china-explorer-favorites',JSON.stringify([...favorites]));updateCounts()}
-function updateCounts(){$('#hero-fav-count').textContent=favorites.size;$('#nav-fav-count').textContent=favorites.size;$('#favorite-count').textContent=favorites.size+' 个目的地'}
-function card(p){const b=document.createElement('button');b.className='province-card'+(selected===p[0]?' selected':'');b.innerHTML=`<div class="card-art">${p[3]}</div><div class="card-info"><div class="card-name"><span>${p[0]}</span><span>${favorites.has(p[0])?'♥':'›'}</span></div><div class="card-city">${p[4]}</div></div>`;b.addEventListener('click',()=>{selected=p[0];showDetail(p);render()});return b}
-function render(){const list=provinces.filter(p=>(region==='全部'||p[2]===region)&&p.join('').toLowerCase().includes(query.toLowerCase()));const grid=$('#province-grid');grid.innerHTML='';$('#result-count').textContent=list.length+' 个地区';$('#list-title').textContent=region==='全部'?'发现中国':region+' · 探索';list.forEach(p=>grid.append(card(p)));if(!list.length)grid.innerHTML='<div class="empty">🌷 没有找到相关地区，换个关键词试试吧。</div>';const fg=$('#favorite-grid');fg.innerHTML='';const saved=provinces.filter(p=>favorites.has(p[0]));saved.forEach(p=>fg.append(card(p)));if(!saved.length)fg.innerHTML='<div class="empty">还没有收藏目的地，点亮喜欢的省份吧 ♡</div>';updateCounts()}
-function showDetail(p){$('#detail-panel').innerHTML=`<div class="detail-cover"><span>${p[3]}</span><small>CHINA · ${p[0]}</small></div><div class="detail-body"><span class="pill">${p[2]} · ${p[4]}</span><h2>${p[0]}</h2><div class="detail-meta">省会 / 首府：${p[1]}</div><p class="detail-intro">${p[7]}</p><div class="detail-facts"><div class="fact"><small>📍 代表景点</small><p>${p[5]}</p></div><div class="fact"><small>🍜 特色美食</small><p>${p[6]}</p></div><div class="fact"><small>🧭 所属地区</small><p>${p[2]}</p></div><div class="fact"><small>✨ 地域印象</small><p>${p[4]}</p></div></div><div class="detail-actions"><button class="favorite-btn" id="toggle-favorite">${favorites.has(p[0])?'♥ 已收藏':'♡ 收藏省份'}</button><button class="more-btn" id="next-province">探索下一个 →</button></div></div>`;$('#toggle-favorite').onclick=()=>{favorites.has(p[0])?favorites.delete(p[0]):favorites.add(p[0]);saveFavorites();showDetail(p);render()};$('#next-province').onclick=()=>{const i=provinces.findIndex(x=>x[0]===p[0]);const next=provinces[(i+1)%provinces.length];selected=next[0];showDetail(next);render()}}
-function setView(v){view=v;document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===v));['explore','regions','favorites'].forEach(x=>$('#'+x+'-view').classList.toggle('hidden',x!==v));if(v==='favorites')render()}
-regions.forEach(r=>{const b=document.createElement('button');b.className='filter'+(r==='全部'?' active':'');b.textContent=r;b.onclick=()=>{region=r;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()};$('#filters').append(b)});
-document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
-$('#search-input').addEventListener('input',e=>{query=e.target.value.trim();render()});
-$('#clear-search').onclick=()=>{$('#search-input').value='';query='';render()};
-const regionGrid=$('#region-grid');regions.slice(1).forEach(r=>{const count=provinces.filter(p=>p[2]===r).length;const b=document.createElement('button');b.className='region-card';b.innerHTML=`<span class="region-icon">${regionIcons[r]}</span><h3>${r}</h3><p>${count} 个省级行政区 · 点击浏览</p>`;b.onclick=()=>{region=r;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.textContent===r));setView('explore');render();window.scrollTo({top:0,behavior:'smooth'})};regionGrid.append(b)});
+
+const grid=document.getElementById('provinceGrid'), search=document.getElementById('searchInput');
+const saved=new Set(JSON.parse(localStorage.getItem('chinaExplorerSaved')||'[]'));
+let activeRegion='全部', onlySaved=false, currentProvince=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const list=provinces.filter(p=>(activeRegion==='全部'||p[2]===activeRegion)&&(!onlySaved||saved.has(p[0]))&&(!q||[p[0],p[1],p[2],p[3],...p[6]].join(' ').toLowerCase().includes(q)));
+ grid.innerHTML=list.map(p=>`<article class="province-card" data-name="${esc(p[0])}" tabindex="0" role="button" aria-label="查看${esc(p[0])}详情"><div class="card-image" style="background-image:url('${p[4]}')"><span class="card-region">${p[2]}</span><button class="favorite-btn ${saved.has(p[0])?'saved':''}" data-fav="${esc(p[0])}" aria-label="收藏${esc(p[0])}">${saved.has(p[0])?'♥':'♡'}</button></div><div class="card-info"><div class="card-title-row"><h3>${p[0]}</h3><span>${p[1]}</span></div><p>${p[3]}</p></div><span class="card-arrow">↗</span></article>`).join('');
+ document.getElementById('resultCount').textContent=`找到 ${list.length} 个目的地`;
+ document.getElementById('emptyState').hidden=list.length!==0;
+ document.getElementById('savedCount').textContent=saved.size;
+}
+function toggleSave(name){saved.has(name)?saved.delete(name):saved.add(name);localStorage.setItem('chinaExplorerSaved',JSON.stringify([...saved]));render();if(currentProvince?.[0]===name)updateFavoriteButton();}
+function updateFavoriteButton(){const b=document.getElementById('detailFavorite');if(currentProvince)b.textContent=saved.has(currentProvince[0])?'♥ 已收藏':'♡ 收藏这个地方';}
+function openDetail(name){const p=provinces.find(x=>x[0]===name);if(!p)return;currentProvince=p;document.getElementById('detailCover').style.backgroundImage=`url('${p[4]}')`;document.getElementById('detailRegion').textContent=p[2]+' / '+p[1];document.getElementById('detailName').textContent=p[0];document.getElementById('detailSubtitle').textContent=p[3];document.getElementById('detailDescription').textContent=p[5];document.getElementById('detailTags').innerHTML=p[6].map(t=>`<span>${esc(t)}</span>`).join('');updateFavoriteButton();document.getElementById('detailDialog').showModal();}
+grid.addEventListener('click',e=>{const fav=e.target.closest('[data-fav]');if(fav){e.stopPropagation();toggleSave(fav.dataset.fav);return;}const card=e.target.closest('[data-name]');if(card)openDetail(card.dataset.name);});
+grid.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-name]')){e.preventDefault();openDetail(e.target.dataset.name);}});
+document.getElementById('regionFilters').addEventListener('click',e=>{const b=e.target.closest('[data-region]');if(!b)return;activeRegion=b.dataset.region;document.querySelectorAll('.filter-chip').forEach(x=>x.classList.toggle('active',x===b));render();});
+search.addEventListener('input',render);
+document.getElementById('savedFilter').addEventListener('click',()=>{onlySaved=!onlySaved;document.getElementById('savedFilter').style.opacity=onlySaved?'1':'.72';document.getElementById('savedFilter').querySelector('span').textContent=onlySaved?'显示全部':'我的收藏';render();});
+document.getElementById('resetSearch').addEventListener('click',()=>{search.value='';activeRegion='全部';onlySaved=false;document.querySelectorAll('.filter-chip').forEach(x=>x.classList.toggle('active',x.dataset.region==='全部'));render();});
+document.getElementById('dialogClose').addEventListener('click',()=>document.getElementById('detailDialog').close());
+document.getElementById('detailFavorite').addEventListener('click',()=>currentProvince&&toggleSave(currentProvince[0]));
+function randomPlace(){const p=provinces[Math.floor(Math.random()*provinces.length)];openDetail(p[0]);}
+document.getElementById('randomTop').addEventListener('click',randomPlace);document.getElementById('randomHero').addEventListener('click',randomPlace);
+document.getElementById('menuToggle').addEventListener('click',()=>document.querySelector('.nav-links').classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('open')));
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search.focus();}});
 render();
